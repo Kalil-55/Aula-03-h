@@ -1,0 +1,11 @@
+p{
+    font-family: Helvetica, sans-serif;
+    background-color:rgb(156, 69, 69);
+    color: blue;
+    padding: 35px;
+    font-size: 35px;
+}
+h1{font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif}
+body{background-color: rgb(175, 155, 194);}
+button{background-color: blue;
+border-radius: 75px;}
